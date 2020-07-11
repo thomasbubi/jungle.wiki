@@ -1,3 +1,3 @@
 ![Welcome to the jungle wiki!](header.jpg)
 # Welcome to the jungle wiki!
-Inspired by a loony mix of [_Monk_](https://www.imdb.com/title/tt0312172/), [Pixar's _Cars_](https://www.pixar.com/feature-films/cars), [_The Witness_](http://the-witness.net/news/) and [_Disco Elysium_](https://zaumstudio.com/) among others, Jungle is a game about a car and its struggles with OCD (and the struggles of the car's owner with the disorder of his beloved vehicle)
+Inspired by a loony mix of [_Monk_](https://www.imdb.com/title/tt0312172/), [Pixar's _Cars_](https://www.pixar.com/feature-films/cars), [_The Witness_](http://the-witness.net/news/), [_Disco Elysium_](https://zaumstudio.com/) and [_Desperados 3_](https://www.youtube.com/watch?v=JGFEY7VJgKw) among others, Jungle is a game about a car and its struggles with OCD (and the struggles of the car's owner with the disorder of his beloved vehicle)

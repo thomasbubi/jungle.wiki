@@ -1,0 +1,7 @@
+I absolute love the graphics, atmosphere, lighting & rendering in [The Touryst](https://www.youtube.com/watch?v=X6KV2-PIHQU). If Jungle could look like this (except the blocky models), that would be awesome!
+
+The lighting in [Tunic](https://www.youtube.com/watch?v=nyUIg4I4OME) looks good, too.
+[Everwild](https://www.youtube.com/watch?v=VYTGWchAlKQ) has a nice graphics Style - the mix of reduced graphics style, photorealistic rendering and its atmosphere is looking nice, although german game show "Game Two" [noted](https://youtu.be/G20HIrTiSHM?t=380) that "nearly every second indie game looks this way nowadays". Maybe the style of Borderlands 3 could be an inspiration, but there's to much toon shading in my opinion.
+The lighting/rendering of [Claybook](https://www.youtube.com/watch?v=3wfq52vxL4M&feature=youtu.be) also looks nice.
+
+Mixing all this with asset & texture quality + camera of [Desperados III](https://desperadosgame.com/) could yield into something cool. (More screenshots/videos can be found [here](https://media.thqnordic.com/?dir=Desperados_III), [preview](https://www.youtube.com/watch?v=-C9eWjLjb5s) by GameStar and a [longer chat](https://www.youtube.com/watch?v=fUO5mVQoWy4) with their creative director)
